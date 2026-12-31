@@ -1,0 +1,13 @@
+{
+  "name": "lets-play-poker",
+  "version": "1.0.0",
+  "description": "5-Card Draw and Texas Hold'em with poker hand evaluation, built with Vue 3.",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test \"tests/**/*.test.js\""
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
